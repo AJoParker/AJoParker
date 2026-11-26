@@ -20,7 +20,7 @@ A reading tracker with bookmarks, built as the workload for a GitOps series. Cle
 A Prometheus exporter in Go that turns GitHub Actions runs into metrics. It polls in the background with ETag caching so scrapes never burn through rate limits, and it counts each run once.  
 `Go` `prometheus/client_golang` `Prometheus` `Grafana` `Docker`
 
-**VueCue** · the Interpreter  
+**[VueCue](https://www.vuecue.io)** · the Interpreter  
 Real-time captioning and ASL interpreter streaming for Deaf and Hard-of-Hearing users, delivered to Vuzix Blade smart glasses. Built at RIT, presented with a live demo at AMPHL 2022, and winner of the "Solving Humanity's Complex Problems" award at Imagine RIT 2022.  
 `React` `TypeScript` `GraphQL` `ASP.NET Core` `SignalR` `EF Core` `SQL Server` `LiveKit` `Kotlin` `Android`
 
