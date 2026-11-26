@@ -8,17 +8,21 @@ I build backend services and cloud-native systems with .NET and Go, then run the
 
 ## 🚀 Selected Projects
 
-**[FedTech Search](https://github.com/AJoParker/fedtech-search)** · the Scout *(in progress)*  
+**[FedTech Search](https://github.com/AJoParker/fedtech-search)** · the Scout  
 Federal tech jobs are hard to find on USAJOBS because real job titles hide inside generic IT postings. FedTech Search pulls out the working title and tech stack so people can search by what the job actually is, then sends them to USAJOBS to apply.  
 `.NET` `PostgreSQL` `Angular` `AWS` `Hybrid extraction (rules + small LLM)`
 
-**[Bookshelf](https://github.com/AJoParker/bookshelf)** · the Librarian *(in progress)*  
+**[Bookshelf](https://github.com/AJoParker/bookshelf)** · the Librarian  
 A reading tracker with bookmarks, built as the workload for a GitOps series. Clean Architecture keeps the database provider out of the API, and Argo CD keeps the cluster in sync with Git.  
 `ASP.NET Core` `Angular` `EF Core` `PostgreSQL` `Docker` `Kubernetes` `Argo CD` `AWS`
 
-**[GitHub Actions Exporter](https://github.com/AJoParker/gha-exporter)** · the Watchman *(in progress)*  
+**[GitHub Actions Exporter](https://github.com/AJoParker/gha-exporter)** · the Watchman  
 A Prometheus exporter in Go that turns GitHub Actions runs into metrics. It polls in the background with ETag caching so scrapes never burn through rate limits, and it counts each run once.  
 `Go` `prometheus/client_golang` `Prometheus` `Grafana` `Docker`
+
+**VueCue** · the Interpreter  
+Real-time captioning and ASL interpreter streaming for Deaf and Hard-of-Hearing users, delivered to Vuzix Blade smart glasses. Built at RIT, presented with a live demo at AMPHL 2022, and winner of the "Solving Humanity's Complex Problems" award at Imagine RIT 2022.  
+`React` `TypeScript` `GraphQL` `ASP.NET Core` `SignalR` `EF Core` `SQL Server` `LiveKit` `Kotlin` `Android`
 
 More: [RoomLoom](https://github.com/AJoParker/roomloom) · [Lampyr](https://github.com/AJoParker/lampyr) · [Fulcrum](https://github.com/AJoParker/fulcrum) · [Between Bells](https://github.com/AJoParker/betweenbells)
 
