@@ -1,48 +1,50 @@
 # Hi, I'm Aaron Joel Parker
-### Software Engineer · .NET / Android / C# / Azure · Real-time and accessibility systems
+### Software Engineer · .NET / Go · AWS / Azure · Kubernetes and DevOps
 [![CKAD](https://img.shields.io/badge/CKAD-Certified-blue?logo=kubernetes)](https://ti-user-certificates.s3.amazonaws.com/e0df7fbf-a057-42af-8a1f-590912be5460/f76d4105-928d-4224-ad24-ea9b92e74fb3-aaron-parker-3dcc81e7-5c80-48ff-a45e-28911be160fe-certificate.pdf)
 
-I build production .NET systems with strong backend, real-time, and Azure foundations. Five-plus years shipping accessibility software at RIT, with end-to-end ownership from design through deployment. Currently deepening AI engineering on the Microsoft cloud.
+I build backend services and cloud-native systems with .NET and Go, then run them on Kubernetes with automated CI/CD and monitoring. Five-plus years shipping real-time accessibility software at RIT, with end-to-end ownership from design through deployment. Currently expanding into AWS alongside Azure.
 
 ---
 
 ## 🚀 Selected Projects
 
-**[RoomLoom](https://github.com/AJoParker/roomloom)** · the Weaver  
-Modular live-conference platform built on hexagonal architecture. Scheduling providers and media backends plug into contracts the core owns. The core never knows which calendar or video system it talks to.  
-`ASP.NET Core` `SignalR` `EF Core` `Azure` `Hexagonal Architecture`
+**[FedTech Search](https://github.com/AJoParker/fedtech-search)** · the Scout *(in progress)*  
+Federal tech jobs are hard to find on USAJOBS because real job titles hide inside generic IT postings. FedTech Search pulls out the working title and tech stack so people can search by what the job actually is, then sends them to USAJOBS to apply.  
+`.NET` `PostgreSQL` `Angular` `AWS` `Hybrid extraction (rules + small LLM)`
 
-**[Fulcrum](https://github.com/AJoParker/fulcrum)** · the Broker *(in progress)*  
-Surfaces market signal from news and filings without shouting or claiming certainty. Built for traders who want context, not noise.  
-`ASP.NET Core` `Blazor Server` `SignalR` `Azure OpenAI` `TimescaleDB` `Clean Architecture`
+**[Bookshelf](https://github.com/AJoParker/bookshelf)** · the Librarian *(in progress)*  
+A reading tracker with bookmarks, built as the workload for a GitOps series. Clean Architecture keeps the database provider out of the API, and Argo CD keeps the cluster in sync with Git.  
+`ASP.NET Core` `Angular` `EF Core` `PostgreSQL` `Docker` `Kubernetes` `Argo CD` `AWS`
 
-**[Lampyr](https://github.com/AJoParker/lampyr)** · the Firefly *(in progress)*  
-Translates environmental sound into haptic and visual awareness for Deaf households. The kitchen smoke alarm becomes a pulse on the wrist and a glow on the wall, without breaking the quiet.  
-`ASP.NET Core` `Blazor` `MAUI` `ONNX Runtime` `Azure IoT Hub` `Azure Functions`
+**[GitHub Actions Exporter](https://github.com/AJoParker/gha-exporter)** · the Watchman *(in progress)*  
+A Prometheus exporter in Go that turns GitHub Actions runs into metrics. It polls in the background with ETag caching so scrapes never burn through rate limits, and it counts each run once.  
+`Go` `prometheus/client_golang` `Prometheus` `Grafana` `Docker`
 
-**[Between Bells](https://github.com/AJoParker/betweenbells)** · the Balcony *(in progress)*  
-Medieval HD-2D stealth where a watchmaker slips past royal guards to reach the princess's balcony before the next bell tolls. Draw a blade and the game ends.  
-`C# 13` `.NET 10` `Silk.NET` `OpenGL 4.1` `GLSL` `ImGui`
+More: [RoomLoom](https://github.com/AJoParker/roomloom) · [Lampyr](https://github.com/AJoParker/lampyr) · [Fulcrum](https://github.com/AJoParker/fulcrum) · [Between Bells](https://github.com/AJoParker/betweenbells)
 
 ---
 
 ## 🧩 Stack
-**Languages**: C# · Go · TypeScript · Python · SQL  
-**.NET**: ASP.NET Core · Blazor · EF Core · SignalR · MAUI · ONNX Runtime  
-**Cloud**: Azure · Azure Functions · Azure IoT Hub · Azure OpenAI · Kubernetes  
-**Data**: SQL Server · PostgreSQL · TimescaleDB · Redis
-**Infrastructure**: Docker · GitHub Actions · Terraform · Bicep · ARM templates
+**Languages**: C# · Go · TypeScript · Python · Bash · SQL  
+**.NET**: ASP.NET Core · EF Core · SignalR · Blazor  
+**Cloud**: AWS · Azure · Linux (RHEL)  
+**Containers**: Docker · Kubernetes · Helm  
+**CI/CD and GitOps**: GitHub Actions · Azure DevOps · Argo CD · Terraform  
+**Observability**: Prometheus · Grafana  
+**Data**: PostgreSQL · SQL Server · Redis
 
 ---
 
 ## 🎯 What I'm building toward
-- Production-grade .NET systems on Azure with real-time and AI surface
-- AI-integrated pipelines built into real platforms, not standalone notebooks
+- Cloud-native platforms on AWS and Azure that make shipping simple for developers
+- GitOps and observability built in from day one, not added later
+- AI built into real platforms, not standalone notebooks
 - Accessibility tooling for Deaf and Hard-of-Hearing communities
 
 ---
 
 ## Certifications
 **Certified Kubernetes Application Developer (CKAD)**, Cloud Native Computing Foundation  
-**Azure AI Cloud Developer Associate (AI-200)**, in progress  
-**Azure DevOps Engineer Expert (AZ-400)**, planned next
+**AWS Certified Solutions Architect – Associate**, in progress  
+**Certified Kubernetes Administrator (CKA)**, planned next  
+**Microsoft Certified: Azure Administrator Associate (AZ-104)**, in progress
