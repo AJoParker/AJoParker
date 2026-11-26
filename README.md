@@ -13,8 +13,8 @@ Federal tech jobs are hard to find on USAJOBS because real job titles hide insid
 `.NET` `PostgreSQL` `Angular` `AWS` `Hybrid extraction (rules + small LLM)`
 
 **[Bookshelf](https://github.com/AJoParker/bookshelf)** · the Librarian  
-A reading tracker with bookmarks, built as the workload for a GitOps series. Clean Architecture keeps the database provider out of the API, and Argo CD keeps the cluster in sync with Git.  
-`ASP.NET Core` `Angular` `EF Core` `PostgreSQL` `Docker` `Kubernetes` `Argo CD` `AWS`
+A reading tracker with bookmarks, built as the workload for a GitOps series. Clean Architecture keeps the database provider out of the API, Entra ID handles sign-in, and Argo CD keeps the cluster in sync with Git.  
+`ASP.NET Core` `Angular` `EF Core` `PostgreSQL` `Docker` `Kubernetes` `Argo CD` `Azure` `Entra ID`
 
 **[GitHub Actions Exporter](https://github.com/AJoParker/gha-exporter)** · the Watchman  
 A Prometheus exporter in Go that turns GitHub Actions runs into metrics. It polls in the background with ETag caching so scrapes never burn through rate limits, and it counts each run once.  
